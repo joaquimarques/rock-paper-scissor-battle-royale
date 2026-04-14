@@ -6,7 +6,7 @@ namespace HelloWorld;
 class Stuff(float x, float y, int theType, float direction = 0f)
 {
     public int type = theType; // 0 - ROCK, 1 - PAPER, 2 - SCISSOR
-    public int speed = 75;
+    public int speed = 45;
     public Vector2 pos = new(x, y);
     public Vector2 vel = new((float)Math.Cos(direction*(Math.PI/180)), (float)Math.Sin(direction*(Math.PI/180)));
     public void Update(float delta)

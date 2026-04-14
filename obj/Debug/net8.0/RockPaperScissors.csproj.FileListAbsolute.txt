@@ -20,3 +20,4 @@ C:\Users\ly97m\Documents\C#\RockPaperScissors\obj\Debug\net8.0\refint\RockPaperS
 C:\Users\ly97m\Documents\C#\RockPaperScissors\obj\Debug\net8.0\RockPaperScissors.pdb
 C:\Users\ly97m\Documents\C#\RockPaperScissors\obj\Debug\net8.0\RockPaperScissors.genruntimeconfig.cache
 C:\Users\ly97m\Documents\C#\RockPaperScissors\obj\Debug\net8.0\ref\RockPaperScissors.dll
+C:\Users\ly97m\Documents\C#\RockPaperScissors\obj\Debug\net8.0\RockPaperScissors.sourcelink.json
