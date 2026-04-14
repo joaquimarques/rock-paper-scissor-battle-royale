@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "VnDZOcCf0/w=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ly97m\\Documents\\C#\\RockPaperScissors\\RockPaperScissors.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ly97m\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
